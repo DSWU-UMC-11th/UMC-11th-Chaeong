@@ -9,8 +9,8 @@ export async function GET(
     return Response.json({ message: "지원하지 않는 TMDB 경로예요." }, { status: 404 });
   }
 
- const baseUrl = process.env.TMDB_API_BASE_URL;
- const token = process.env.TMDB_ACCESS_TOKEN;
+ const baseUrl = process.env.TMDB_API_BASE_URL
+ const token = process.process.env.TMDB_ACCESS_TOKEN
   if (!baseUrl || !token) {
     return Response.json({ message: "TMDB 환경 변수가 설정되지 않았어요." }, { status: 500 });
   }
